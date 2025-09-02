@@ -1,0 +1,53 @@
+@charset 'UTF-8';
+
+body{
+    background-image: linear-gradient(to right, #fad8f0, #d4a885);
+    font-family: Arial, Helvetica, sans-serif;}
+h1{
+    color: #274259;}
+
+p{color: rgb(68, 68, 68);}
+/*---------------------------------------*/
+
+h1#principal{
+    background-color: #274259;
+    color: white;
+    text-align: center;}
+/*---------------------------------------*/
+
+h2.basico{
+    color: #9d6565;}
+
+h2.medio{
+    color: #833a3a;
+    text-align: center;}
+
+h2.avanc{
+    color: #681313;
+    text-align: right;}
+/*---------------------------------------*/
+
+p.basico{text-align: left;}
+p.medio{text-align: center;}
+p.avanc{text-align: right;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+Qual a diferença em ID e CLASS:
+  - ID:
+     identificado com (#)
+     usado somente 1x
+
+  - CLASS:
+*/

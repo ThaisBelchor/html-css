@@ -1,0 +1,43 @@
+@charset "UTF-8";
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*------------------------------------------------------
+font-family: work-sans, sans-serif; - (fonte)
+font-height: bolder;                - (negrito ou não)
+font-size: 3em;                     - ("tamanho")
+font-style: italic;                 - (itálico ou não)
+-------------------------------------------------------
+-> font-style ->font-weight ->font-size ->font-family
+-------------------------------------------------------
+--- font: italic bolder 3em 'Work Sans', sans-serif ---
+-------------------------------------------------------*/
+
+
+body {
+    background-image: linear-gradient(to right, #F2E4BB, #F2E2CE);
+}
+
+main{
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px #9b846e;
+    width: 600px;
+    padding: 10px;
+    margin: auto;
+}
+
+p {
+    text-align: justify;
+}
+
+h1{
+    color: #594A3C;
+    text-align: center;
+    text-shadow: 1px 1px 6px #594A3C;
+}
+
+h2{
+    color: #6e5f50;
+}

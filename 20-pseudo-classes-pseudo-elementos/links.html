@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;}
+
+ a {color: black;
+    font-weight: bold;
+
+/* Tirar o sublinhado dos links da página */
+    text-decoration: none;}
+
+
+/* Para links que ja foram clicados */
+a:visited{
+    color: blueviolet;}
+
+
+/* Muda o texto enquanto clica */
+a:active{
+    color: rgb(18, 185, 171);}
+
+
+a:hover{
+    color: rgb(121, 120, 120);
+
+    text-decoration: underline;}
+
+/*  Antes  */
+a::before{
+    content: "⮞";}
+
+    
+/*  Depois  */
+a::after{
+    content: "⮜";
+    text-decoration: none;
+    font-weight: normal;
+    color: rgb(173, 173, 172);}
+   
+/*
+SELETORES PERSONALIZADOS
+# - id
+. - class
+: - pseudo-class
+:: - pseudo-element
+> - children (filho)
+*/   
+      
+   </style>    
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://www.instagram.com/tahbelchor/?next=%2F&hl=pt-br" target="_blank">Instagram</a></li>
+
+        <li><a href="https://www.youtube.com/@taholiveira11" target="_blank">Canal do Youtube</a></li>
+
+        <li><a href="https://www.facebook.com/thais.oliveira.928806/" target="_blank">Facebook</a></li>
+    </ul>
+
+<!--(target="_blank") usado para abrir o link em uma nova aba--> 
+    
+</body>
+</html>

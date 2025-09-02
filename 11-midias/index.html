@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em HTML</title>
+</head>
+
+<body>
+    <h1>Imagens Dinâmicas</h1>
+    <p>Tente abrir esse site em vários dispositivos diferentes ou simplesmente aumente e duminua o tamanho do seu
+        navegador.</p>
+    <picture>
+        <source media="(max-widht: 750px)" srcset="imagens/foto-p.png" type="image/png">
+        <source media="(max-widht: 1050px)" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-g.png" alt="Imagem flexível">
+    </picture>
+    <!-- Comigo não funcionou a mudança no tamanhos das imagens :( -->
+    <hr>
+
+    <h1>Reproduzindo Áudios</h1>
+    <p>Vamos aprender a reproduzir áudios em HTML5</p>
+    <audio src="midias/music1.mp3" controls autoplay></audio>
+    <!-- Arquivos de áudios aceitos: MP3  WAV  OGG-->
+
+    <audio preload="metadata" controls>
+        <source src="midias/guanabara.mp3" type="audio/mpeg">
+    </audio>
+    <!-- Não tenho como testar audios. Testar depois. -->
+    <hr>
+
+
+    <h1>Inserindo vídeos hospedados localmente</h1>
+    <p>Este vídeo esta hospedado no meu próprio servidor.</p>
+    <video src="midias/video1.mp4" width="400" controls></video>
+    <hr>
+
+
+    <h1>Inserindo vídeos hospedados externamente</h1>
+    <p>Este vídeo está hospedado do Youtube</p>
+    <iframe width="400" height="215" src="https://www.youtube.com/embed/rx8EhkXk9zs?si=62UV01HGHL_Ghyhj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <hr>
+
+
+</body>
+
+</html>
